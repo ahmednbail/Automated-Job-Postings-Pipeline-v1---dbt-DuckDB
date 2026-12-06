@@ -1,0 +1,19 @@
+[project]
+name = "automated-job-postings-pipeline-v1-dbt-duckdb"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ahmednbail", email = "116032681+ahmednbail@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dbt>=2.0.13",
+]
+
+[project.scripts]
+automated-job-postings-pipeline-v1-dbt-duckdb = "automated_job_postings_pipeline_v1_dbt_duckdb:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
